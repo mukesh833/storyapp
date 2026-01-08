@@ -1,5 +1,7 @@
 package com.example.storyapp
 
+import java.io.Serializable
+
 data class Booksname(
     var book_id        : Int?    = null,
      var book_image_link : String? = null,
@@ -9,4 +11,4 @@ data class Booksname(
   var link          : String? = null,
      var writer        : String? = null,
      var book_content  : String? = null
-)
+) : Serializable

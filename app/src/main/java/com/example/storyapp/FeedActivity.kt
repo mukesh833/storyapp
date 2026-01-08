@@ -10,14 +10,14 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.google.firebase.database.*
 
-class functionalityActivity : AppCompatActivity() {
+class FeedActivity : AppCompatActivity() {
     private lateinit var database: DatabaseReference
     private lateinit var rec: RecyclerView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContentView(R.layout.activity_functionality)
+        setContentView(R.layout.activity_feed)
 
         // Set padding based on system bars (if needed)
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
@@ -40,8 +40,8 @@ class functionalityActivity : AppCompatActivity() {
             Log.d("FIREBASE", "${it.result}")
             if (booksList.isNotEmpty()) {
                 Log.d("FIREBASE", "Number of books retrieved: ${booksList.size}")
-                rec.layoutManager = LinearLayoutManager(this@functionalityActivity)
-                rec.adapter = StoryAdapter(this@functionalityActivity, booksList)
+                rec.layoutManager = LinearLayoutManager(this@FeedActivity)
+                rec.adapter = StoryAdapter(this@FeedActivity, booksList)
             }
         }
     }

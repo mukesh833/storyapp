@@ -43,12 +43,14 @@ class StoryAdapter(private val context: Context, private val storyList: MutableL
 
 
         holder.card.setOnClickListener {
-            val intent=Intent(context,detailActivity::class.java)
-
-
-
-
-            context.startActivity(intent)
+            val book = storyList.get(position)
+            if (book.link != null && book.link!!.isNotEmpty()) {
+                val intent = Intent(context, PdfViewerActivity::class.java)
+                intent.putExtra("pdf_url", book.link)
+                context.startActivity(intent)
+            } else {
+                 android.widget.Toast.makeText(context, "No PDF link available", android.widget.Toast.LENGTH_SHORT).show()
+            }
         }
     }
 
