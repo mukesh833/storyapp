@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main">
+
+    <ImageView
+        android:id="@+id/imageViewLogo"
+        android:layout_width="300dp"
+        android:layout_height="250dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/story" >
+
+    </ImageView>
+
+    <EditText
+        android:id="@+id/editTextUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/imageViewLogo"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="20dp"
+        android:hint="Username"
+        android:drawableStart="@drawable/person"
+        android:drawablePadding="10dp"
+
+        android:padding="10dp" >
+
+    </EditText>
+
+    <EditText
+        android:id="@+id/editTextPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/editTextUsername"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="20dp"
+        android:hint="Password"
+        android:drawableStart="@drawable/password_svgrepo_com"
+        android:drawablePadding="10dp"
+        android:inputType="textPassword"
+        android:padding="10dp" >
+
+    </EditText>
+
+    <Button
+        android:id="@+id/buttonLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/editTextPassword"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="20dp"
+        android:text="Login" >
+
+    </Button>
+  <TextView
+      android:layout_width="match_parent"
+      android:id="@+id/signup"
+      android:text="Don't have an account ?  Signup"
+      android:layout_below="@id/buttonLogin"
+      android:padding="10dp"
+      android:layout_margin="20dp"
+      android:textStyle="italic"
+      android:textColor="@color/lightyellow"
+      android:layout_height="wrap_content">
+
+    </TextView>
+
+
+
+    <com.google.android.gms.common.SignInButton
+        android:layout_width="match_parent"
+        android:id="@+id/google"
+        android:layout_height="wrap_content"
+android:layout_below="@id/signup"
+        android:padding="30dp">
+
+    </com.google.android.gms.common.SignInButton>
+
+
+
+
+</RelativeLayout>

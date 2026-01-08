@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lightblue">#664C98BA</color>
+    <color name="lightyellow">#C15106</color>
+    <color name="lightyell">#FFC107</color>
+    <color name="lightbell">#68B46B</color>
+    <color name="lightbel">#4CE083</color>
+    <color name="lightbe">#95D1AB</color>
+</resources>

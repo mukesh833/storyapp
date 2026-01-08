@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".userdataActivity">
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="enter username"
+        android:layout_margin="20dp"
+        android:id="@+id/username">
+
+    </EditText>
+
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="enter age "
+        android:layout_margin="20dp"
+
+        android:id="@+id/userage">
+
+    </EditText>
+
+
+
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint=" enter adreess"
+        android:layout_margin="20dp"
+
+        android:id="@+id/useraddress">
+
+    </EditText>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="save"
+        android:padding="10dp"
+        android:layout_gravity="center"
+        android:id="@+id/save">
+
+    </Button>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="update"
+        android:layout_margin="20dp"
+
+        android:padding="10dp"
+        android:layout_gravity="center"
+        android:id="@+id/update">
+
+    </Button>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="delete"
+        android:layout_margin="10dp"
+
+        android:padding="10dp"
+        android:layout_gravity="center"
+        android:id="@+id/del">
+
+    </Button>
+
+
+    <TextView
+        android:id="@+id/data"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </TextView>
+
+
+</LinearLayout>

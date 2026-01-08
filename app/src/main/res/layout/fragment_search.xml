@@ -1,0 +1,55 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+    android:textStyle="bold"
+    android:textSize="28sp"
+    android:text="Search "
+    android:gravity="center"
+    android:drawablePadding="20dp"
+    >
+
+  </TextView>
+
+  <!-- Spinner for categories -->
+
+
+  <!-- Search bar -->
+  <SearchView
+      android:id="@+id/searchView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+
+      android:queryHint="Search..."
+      android:iconifiedByDefault="false"
+      android:padding="16dp">
+
+  </SearchView>
+
+  <Spinner
+      android:layout_margin="30dp"
+      android:id="@+id/categorySpinner"
+      android:layout_width="match_parent"
+      android:paddingStart="30dp"
+      android:layout_below="@id/searchView"
+      android:layout_height="wrap_content"
+      android:padding="16dp"
+      android:layout_marginTop="16dp">
+
+  </Spinner>
+
+
+  <!-- RecyclerView for search results -->
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@+id/recyclerView"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:layout_below="@id/searchView"
+      android:padding="8dp"/>
+
+</LinearLayout>
